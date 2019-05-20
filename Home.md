@@ -35,3 +35,9 @@ _php artisan storage:link_
 
 **Executar os seeds para popular o banco:**  
 _php artisan db:seed_
+
+**Iniciar Servidor:**  
+_php artisan serve_  
+
+**Testar no navegador:**  
+__http://localhost:8000__
